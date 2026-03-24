@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+<title>Sección de Archivos - UMSS</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-center">
+    <div class="nav-sub">Universidad Mayor de San Simón · Cochabamba</div>
+  </div>
+  <div class="nav-links">
+    <a href="#inicio">Inicio</a>
+    <a href="#quienes-somos">Quiénes Somos</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#mision-vision">Misión y Visión</a>
+    <a href="#contacto">Contacto</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero-split" id="inicio">
+  <!-- LADO IZQUIERDO: Fondo azul degradado con texto -->
+  <div class="hero-left">
+    <div class="hero-grid"></div>
+    <div class="hero-content">
+      <div class="hero-badge"><span>UMSS. ARCHIVOS CENTRAL</span></div>
+      <div class="hero-title-text">
+        <h1>Sección de<br>Archivos<br>Central</h1>
+      </div>
+    </div>
+  </div>
+
+  <!-- LADO DERECHO: Slider de imágenes -->
+  <div class="hero-right">
+    <div class="hero-slider">
+      <div class="hero-slide active" style="background-image: url('imagenes/slide1.jpg')"></div>
+      <div class="hero-slide" style="background-image: url('imagenes/slide2.jpg')"></div>
+      <div class="hero-slide" style="background-image: url('imagenes/slide3.jpg')"></div>
+      <div class="hero-slide" style="background-image: url('imagenes/slide4.jpg')"></div>
+    </div>
+    <div class="hero-slider-overlay"></div>
+  </div>
+
+
+</section>
+
+
+<!-- QUIÉNES SOMOS -->
+<section class="about reveal" id="quienes-somos">
+  <div class="section-label">Quiénes Somos  </div>
+  <div class="about-grid">
+    <div class="about-left">
+      <h2>Transparencia y orden al <em>servicio</em> universitario</h2>
+      <p>La Sección de Archivos de la UMSS es la dependencia encargada de conservar, organizar y poner a disposición de estudiantes, docentes e instituciones el acervo documental universitario. Actuamos con apego a la legalidad, garantizando la integridad y autenticidad de cada documento.</p>
+      <p style="margin-top:1rem;">Nuestro equipo de profesionales trabaja para simplificar los trámites documentales, reducir tiempos de espera y ofrecer certeza en cada proceso.</p>
+      <div class="mission-box">
+        <p>"Nuestra misión es ser el puente entre el ciudadano y la información institucional, garantizando que cada documento sea un instrumento de confianza y seguridad para toda la comunidad universitaria."</p>
+      </div>
+    </div>
+    <div class="about-right">
+      <div class="team-card"><div class="team-info"><h4>Dirección General de Archivos</h4><p>Supervisión y coordinación de todos los procesos documentales del departamento.</p></div></div>
+      <div class="team-card"><div class="team-info"><h4>Unidad de Certificaciones</h4><p>Emisión y validación oficial de certificados y constancias institucionales.</p></div></div>
+      <div class="team-card"><div class="team-info"><h4>Área de Legalización y Apostilla</h4><p>Habilitación de documentos para uso nacional e internacional conforme a la Convención de La Haya.</p></div></div>
+      <div class="values-row">
+        <div class="value-item"><div class="v-icon"></div><h5>Legalidad</h5><p>Marco jurídico vigente</p></div>
+        <div class="value-item"><div class="v-icon"></div><h5>Seguridad</h5><p>Integridad documental</p></div>
+        <div class="value-item"><div class="v-icon"></div><h5>Servicio</h5><p>El ciudadano primero</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIOS -->
+<section class="services-section reveal" id="servicios">
+  <div class="services-inner">
+    <div class="section-label">Nuestros Servicios</div>
+    <h2>Lo que hacemos por usted</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-number">01</div>
+        <div class="service-icon"></div>
+        <h3>Certificados</h3>
+        <p>Emisión de documentos oficiales que acreditan hechos, situaciones o condiciones registradas en nuestros archivos institucionales.</p>
+        <button class="service-btn" onclick="openModal('certificados')">
+          Tipos de Certificados
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+      <div class="service-card">
+        <div class="service-number">02</div>
+        <div class="service-icon"></div>
+        <h3>Legalización</h3>
+        <p>Legalización de documentos acadé micos y oficiales para uso nacional e internacional, garantizando autenticidad y validez.</p>
+        <button class="service-btn" onclick="openModal('legalizacion')">
+          Tipos de Legalización
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+      <div class="service-card">
+        <div class="service-number">03</div>
+        <div class="service-icon"></div>
+        <h3>Apostilla</h3>
+        <p>Apostillado internacional que valida documentos públicos para ser reconocidos en países miembros sin trámites adicionales.</p>
+        <button class="service-btn" onclick="openModal('apostilla')">
+          Requisitos para la Apostilla
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MISIÓN Y VISIÓN -->
+<section class="mission-vision-section reveal" id="mision-vision">
+  <div class="mission-vision-container">
+    <div class="section-label">Misión y Visión</div>
+    <h2>Nuestro Compromiso con Ustedes</h2>
+
+    <div class="mission-vision-duo">
+      <div class="mv-item mission-item">
+        <h3>Misión</h3>
+        <p>Garantizar la guarda, organización y disponibilidad de la documentación universitaria con máxima trasparencia y precisión. Proporcionamos servicios ágiles, confiables y de calidad que facilitan el acceso a información institucional, contribuyendo al fortalecimiento administrativo y académico de la UMSS.</p>
+      </div>
+
+      <div class="mv-item vision-item">
+        <h3>Visión</h3>
+        <p>Ser la dependencia referente en gestión documental en la educación superior boliviana, implementando tecnología moderna y buenas prácticas internacionales. Buscamos consolidar un modelo de archivo dinámico, seguro y accesible que responda a los desafíos de la información digital.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<!-- FOOTER -->
+<footer>
+  <section class="contact-wrap reveal" id="contacto">
+    <div class="contact-section">
+      <div class="contact-left">
+        <h2>Estamos aquí para <em>contactos</em></h2>
+        <div class="contact-info">
+          <div class="contact-item"><div class="contact-item-text"><strong>Dirección</strong><span>Seccion de Archivos Central, Edificio Administrativo, Planta Baja</span></div></div>
+          <div class="contact-item"><div class="contact-item-text"><strong>Teléfono</strong><span>911</span></div></div>
+          <div class="contact-item"><div class="contact-item-text"><strong>Correo Electrónico</strong><span>archivos@umss.edu.bo</span></div></div>
+        </div>
+      </div>
+      <div>
+        <div class="hours-card">
+          <h3>Horario de Atención</h3>
+          <div class="hours-row"><span>Lunes – Viernes</span><span>08:00 – 16:00 hrs</span></div>
+        </div>
+        </div>
+        <!-- MAPA DE UBICACIÓN -->
+        <div class="map-card">
+          <h3>Ubicación - Sección de Archivos</h3>
+          <div class="map-container">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d951.9652!2d-66.14723!3d-17.39352!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x93e3746c5d3dd5a5%3A0x6e8c7b9d5b5c5a5a!2sUMSS%20-%20Universidad%20Mayor%20de%20San%20Sim%C3%B3n!5e0!3m2!1ses!2sbo!4v1" width="100%" height="180" style="border:0; border-radius:6px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
